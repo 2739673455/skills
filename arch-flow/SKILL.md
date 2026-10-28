@@ -1,5 +1,5 @@
 ---
-name: architecture-flow-diagrams
+name: arch-flow
 description: 绘制、修改或检查项目架构图和业务流程图。适用于梳理运行架构、流程分支、状态变化和图形布局，以及维护相关架构文档和预览。
 ---
 

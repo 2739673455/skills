@@ -1,5 +1,5 @@
 ---
-name: language-polish
+name: polish
 description: 润色文字，调整表达、语气和行文风格；也可按要求审读或只标注表达问题。
 ---
 
